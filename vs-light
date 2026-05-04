@@ -1,0 +1,28 @@
+background = #ffffff
+foreground = #1f2328
+
+cursor-color = #202020
+
+selection-foreground = #1f2328
+selection-background = #c6daf3
+
+# Theme is the Dracula+ theme with the following palette numbers modified:
+# 1 (errors), 4 (directories), and 5 (symlinks)
+
+palette = 0=#1a1a1a
+palette = 1=#953800
+palette = 2=#26a439
+palette = 3=#cdac07
+palette = 4=#0631fa
+palette = 5=#ae02db
+palette = 6=#479ec2
+palette = 7=#98989d
+
+palette = 8=#464646
+palette = 9=#ff453a
+palette = 10=#32d74b
+palette = 11=#e4bc00
+palette = 12=#0b84ff
+palette = 13=#bf5af2
+palette = 14=#69c9f2
+palette = 15=#ffffff
